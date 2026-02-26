@@ -1,0 +1,15 @@
+﻿# Azure OpenAI SDK (supports API key authentication)
+openai
+
+# UI Framework
+gradio
+
+# Environment Management
+python-dotenv
+
+# Async HTTP client (for potential future use)
+aiohttp
+
+# Document processing
+PyPDF2>=3.0.0
+python-docx>=0.8.11
